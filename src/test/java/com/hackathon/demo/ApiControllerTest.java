@@ -46,7 +46,7 @@ class ApiControllerTest {
                     .andExpect(content().contentTypeCompatibleWith(MediaType.APPLICATION_JSON))
                     .andExpect(jsonPath("$.application").value("Hackathon Demo App"))
                     .andExpect(jsonPath("$.message").value("Hello! Application is running successfully.v1"))
-                    .andExpect(jsonPath("$.version").value("1.0.0"));
+                    .andExpect(jsonPath("$.version").value("1.1.1"));
         }
     }
 
